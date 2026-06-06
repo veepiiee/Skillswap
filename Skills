@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSwap - Tausche deine Talente</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header / Navigation */
+        header {
+            background: #ffffff;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2ecc71;
+        }
+
+        .logo span {
+            color: #34495e;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #2ecc71;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+            color: white;
+            padding: 100px 50px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: #34495e;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .cta-btn:hover {
+            transform: scale(1.05);
+            background: #2c3e50;
+        }
+
+        /* Features Section */
+        .features {
+            padding: 80px 50px;
+            max-width: 1200px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+            color: #34495e;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #2ecc71;
+        }
+
+        /* Pricing Sneak Peek (Wirtschaftlichkeit) */
+        .pricing {
+            background: #ebf5fb;
+            padding: 80px 50px;
+            text-align: center;
+        }
+
+        .pricing h2 {
+            margin-bottom: 10px;
+            color: #34495e;
+        }
+
+        .pricing p {
+            margin-bottom: 40px;
+            color: #7f8c8d;
+        }
+
+        .price-box {
+            background: white;
+            max-width: 350px;
+            margin: auto;
+            padding: 40px;
+            border-radius: 15px;
+            border: 2px solid #2ecc71;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .price {
+            font-size: 32px;
+            font-weight: bold;
+            color: #34495e;
+            margin: 20px 0;
+        }
+
+        /* Footer */
+        footer {
+            background: #34495e;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Skill<span>Swap</span></div>
+        <nav>
+            <a href="#features">Konzept</a>
+            <a href="#premium">Premium</a>
+            <a href="#download" style="color: #2ecc71; font-weight: bold;">Jetzt testen</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Lerne Spanisch. Repariere Fahrräder. Kostet nix.</h1>
+        <p>Die erste Plattform, auf der Wissen und Talente die Währung sind. Tausche deine Skills direkt in deiner Umgebung.</p>
+        <a href="#download" class="cta-btn">Kostenlos App laden</a>
+    </section>
+
+    <section id="features" class="features">
+        <h2>Wie funktioniert SkillSwap?</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>1. Profil erstellen</h3>
+                <p>Trage ein, was du gut kannst (z.B. Mathe-Nachhilfe, Videoschnitt) und was du gerne lernen möchtest.</p>
+            </div>
+            <div class="card">
+                <h3>2. Match finden</h3>
+                <p>Unser smarter Algorithmus schlägt dir Tauschpartner in deiner Nähe vor, die genau deine Fähigkeiten suchen.</p>
+            </div>
+            <div class="card">
+                <h3>3. Skills swappen</h3>
+                <p>Trfft euch digital oder im echten Leben. Ihr helft euch gegenseitig – komplett ohne Geld.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="premium" class="pricing">
+        <h2>Unser Premium-Modell</h2>
+        <p>Grundsätzlich kostenlos. Für Power-User haben wir mehr.</p>
+        <div class="price-box">
+            <h3>SkillSwap Plus</h3>
+            <div class="price">2,99 € <span style="font-size: 16px; font-weight: normal;">/ Monat</span></div>
+            <p style="margin-bottom: 20px; color: #555;">Unbegrenzte Swaps, Profil-Booster in deiner Stadt und sehen, wer dein Profil besucht hat.</p>
+            <a href="#download" class="cta-btn" style="background: #2ecc71;">Jetzt upgraden</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 SkillSwap UG (haftungsbeschränkt). Erstellt für das Schulprojekt „Unternehmensgründung“.</p>
+    </footer>
+
+</body>
+</html>
